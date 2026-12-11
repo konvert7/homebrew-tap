@@ -4,21 +4,21 @@
 class Klint < Formula
   desc "Architecture-as-Code linter: layer boundaries, imports and forbidden patterns"
   homepage "https://klint.dev"
-  version "1.14.1"
+  version "1.15.1"
   license "MIT"
 
   if OS.mac? && Hardware::CPU.arm?
-    url "https://github.com/konvert7/klint/releases/download/v1.14.1/klint-1.14.1-darwin-arm64.tar.gz"
-    sha256 "17331f84a3ce636e06b28c88e4329f139011867bdde762f12048057c398f979c"
+    url "https://github.com/konvert7/klint/releases/download/v1.15.1/klint-1.15.1-darwin-arm64.tar.gz"
+    sha256 "cd843d05ab5fc78bdd9aa1f43149611beabacc447d19e91b5e7d1603679bd3dc"
   elsif OS.mac?
-    url "https://github.com/konvert7/klint/releases/download/v1.14.1/klint-1.14.1-darwin-x64.tar.gz"
-    sha256 "5f9853b5111b5bdb0af88f73cedf3773667aa19f7d9b964241252aeea1fa1d38"
+    url "https://github.com/konvert7/klint/releases/download/v1.15.1/klint-1.15.1-darwin-x64.tar.gz"
+    sha256 "46b80e227a26f725dec077fd92731c22ddf05b9f4952209961f57b701e828fa4"
   elsif Hardware::CPU.arm?
-    url "https://github.com/konvert7/klint/releases/download/v1.14.1/klint-1.14.1-linux-arm64.tar.gz"
-    sha256 "741f0a3bd82666778322f0b8d41d407a7c88e9228e2f8b924e6b4900fdd09020"
+    url "https://github.com/konvert7/klint/releases/download/v1.15.1/klint-1.15.1-linux-arm64.tar.gz"
+    sha256 "97ae642d61876c462233b0e431df890e2d30365dbdaae9be3a93cfa180653eb2"
   else
-    url "https://github.com/konvert7/klint/releases/download/v1.14.1/klint-1.14.1-linux-x64.tar.gz"
-    sha256 "06f5d1ec6316df2d6a108ed9a283e59edad9a0cb134749dc14da8e463d7ad07f"
+    url "https://github.com/konvert7/klint/releases/download/v1.15.1/klint-1.15.1-linux-x64.tar.gz"
+    sha256 "a3ba2e7fc297c5ab216e88518024990eed2ede5894f7c818a351f83a0cae5232"
   end
 
   def install
